@@ -22,7 +22,6 @@ export default function StringGenerator() {
   const [autoGenerateOnChange, setAutoGenerateOnChange] = useState(true);
 
 
-
   // 2. Callback Hook for generation logic
   const generateRandomString = useCallback((len, config) => {
     const { upper, lower, nums, syms, pref, suff } = config;
